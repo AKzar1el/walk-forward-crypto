@@ -125,6 +125,8 @@ shipped baseline (sources in the [ledger](docs/NUMBERS_LEDGER.md)).
 
 ![Graveyard](docs/assets/graveyard.png)
 
+*Data attribution (sentiment experiment): [Alternative.me Crypto Fear & Greed Index](https://alternative.me/crypto/fear-and-greed-index/); funding-positioning signals use Binance funding data.*
+
 **1. Refit daily instead of weekly.** *Why it sounded good:* markets move
 fast; re-fit faster, adapt faster. *What the data showed:* −33.7, −40.9 and
 −25.9 points across the three years. A 30-day ranking barely changes in a
@@ -153,7 +155,7 @@ safe never fire, because vol targeting already contains the episodes. The
 weekly schedule plus vol scaling *is* the adaptation mechanism.
 
 **5. Sentiment and positioning signals in the zoo.** *Why it sounded good:*
-more information, better picks — Fear & Greed and funding-positioning
+more information, better picks — the [Alternative.me Crypto Fear & Greed Index](https://alternative.me/crypto/fear-and-greed-index/) and funding-positioning
 signals as extra candidates. *What the data showed:* −13.6 and −22.8 points
 in 2024/2025 (2026 alone improved slightly — which is exactly how
 overfitting bait looks). Every extra candidate makes a 30-day ranking
@@ -286,6 +288,8 @@ this for a living.
 This case study — text, charts and documentation — is released under the
 [MIT License](LICENSE). The underlying strategy source is not part of this
 repository (see [docs/REDACTION_REPORT.md](docs/REDACTION_REPORT.md)).
+
+**Data-rights clarification (2026-12-10).** The MIT license applies only to original material for which the author holds the relevant rights. Third-party market and sentiment data, and any outputs subject to their providers' terms, are not relicensed by this notice. Binance publication permissions for derived research results are under review; no additional reuse rights are asserted. This clarification does not purport to revoke any valid rights previously granted.
 
 ---
 

@@ -65,8 +65,10 @@ the **worst single-year delta**.
 | 1h bars | −8.6pp (2024) | −8.6 / **+6.5** / −1.4 (mixed — see discrepancy log) |
 | Drawdown kill switch (12%) | −43.1pp (2026) | −5.6 / −17.8 / −43.1 |
 | Emergency refit on 5% drawdown | −22.1pp (2026) | −3.4 / −2.4 / −22.1 |
-| Sentiment + positioning signals in the zoo | −22.8pp (2025) | −13.6 / −22.8 / **+6.6** (fails 2 of 3 years) |
+| Sentiment + positioning signals in the zoo ([Alternative.me Crypto Fear & Greed Index](https://alternative.me/crypto/fear-and-greed-index/); Binance funding data) | −22.8pp (2025) | −13.6 / −22.8 / **+6.6** (fails 2 of 3 years) |
 | Fixed leverage ≥1.5x without vol scaling | account → $0 | B `graveyard`: five configs, each with a triple-digit best year, all liquidated (four on 2020-03-12, one on 2018-01-16) |
+
+**Data rights:** The MIT license applies only to original material for which the author holds the relevant rights. Third-party market and sentiment data, and any outputs subject to their providers' terms, are not relicensed by this notice. Binance publication permissions for derived research results are under review; no additional reuse rights are asserted. This clarification does not purport to revoke any valid rights previously granted.
 
 Supporting artifact figures quoted in README:
 
