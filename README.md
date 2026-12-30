@@ -275,13 +275,9 @@ not a brokerage statement.
 
 ---
 
-## Work with me
+## Author
 
-I build trading infrastructure, data pipelines and research tooling like
-this for a living.
-
-- Email: **tomi.seregi99@gmail.com** · LinkedIn: **https://www.linkedin.com/in/tomi-seregi/** · Site: **https://tomiseregi.si**
-- **Available for trading-infrastructure and data engineering work.**
+Research by [Tomi Šeregi](https://tomiseregi.si).
 
 ## License
 
